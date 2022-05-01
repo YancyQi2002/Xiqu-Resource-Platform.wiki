@@ -4,9 +4,10 @@ Welcome to the Xiqu-Resource-Platform wiki!
 
 ## 许可证：
 
-|    时间    |                            许可证                            |
-| :--------: | :----------------------------------------------------------: |
-| 2022-03-14 | [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.txt) |
+|      时间      |                            许可证                            | 所属版本 |
+| :------------: | :----------------------------------------------------------: | :------: |
+| ~~2022-03-14~~ | ~~[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.txt)~~ |  0.0.0   |
+|   2022-05-01   | [GNU Affero General Public License v3](https://www.gnu.org/licenses/agpl-3.0.txt) |  0.0.1   |
 
 ## 更新记录：
 
@@ -30,4 +31,5 @@ Welcome to the Xiqu-Resource-Platform wiki!
 | 2022-04-18 |            可以运行的 Node 版本和 pnpm 版本的说明            |
 | 2022-04-19 |                    用户权限显示和修改页面                    |
 | 2022-04-23 | 改变 .vue 中 template 和 script 的位置，拆分出 localStorage 的清空，剧目信息页面 |
+| 2022-05-01 | 版本更新，修改滚动条样式，修改闪屏，修改关于页面，许可证切换为 AGPL v3 |
 
