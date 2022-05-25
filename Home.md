@@ -32,4 +32,5 @@ Welcome to the Xiqu-Resource-Platform wiki!
 | 2022-04-19 |                    用户权限显示和修改页面                    |
 | 2022-04-23 | 改变 .vue 中 template 和 script 的位置，拆分出 localStorage 的清空，剧目信息页面 |
 | 2022-05-01 | 版本更新，修改滚动条样式，修改闪屏，修改关于页面，许可证切换为 AGPL v3 |
+| 2022-05-25 |                          一般性更新                          |
 
