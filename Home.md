@@ -34,4 +34,5 @@ Welcome to the Xiqu-Resource-Platform wiki!
 | 2022-05-01 | 版本更新，修改滚动条样式，修改闪屏，修改关于页面，许可证切换为 AGPL v3 |
 | 2022-05-25 |                          一般性更新                          |
 | 2022-06-19 |                  更新 Tauri 到正式 1.0 版本                  |
+| 2022-07-17 |                     Vite 2 迁移到 Vite 3                     |
 
